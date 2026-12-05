@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T02:31:22.490718Z",
+ "updated": "2026-12-05T09:44:30.696747Z",
  "hosts": [
-  "jkunzyapi.com",
   "ikunzyapi.com",
-  "zuidazy.me",
   "zuidazy.co",
+  "zuidazy.me",
   "api.zuidapi.com",
-  "lzizy5.com"
+  "www.lzzy.tv",
+  "app.bfzyapi.com"
  ],
  "probed": 109,
  "alive": 26,
