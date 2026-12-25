@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T07:49:46.886350Z",
+ "updated": "2026-12-25T08:03:10.598909Z",
  "hosts": [
-  "jkunzyapi.com",
-  "ikunzyapi.com",
   "api.wujinapi.com",
+  "api.zuidapi.com",
   "api.wujinapi.me",
-  "lzizy.net",
-  "zuidazy.co"
+  "zuidazy.me",
+  "zuidazy.co",
+  "app.bfzyapi.com"
  ],
  "probed": 113,
  "alive": 29,
